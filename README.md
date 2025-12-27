@@ -1,16 +1,76 @@
-# moves_app
+<p align="center">
+  <img src="assets/readme/cover.png" alt="Movies App Preview" width="700"/>
+</p>
 
-A new Flutter project.
+# Movies App 🎬
+A modern movies browsing mobile application built with Flutter.
 
-## Getting Started
+Movies App allows users to explore popular movies, view detailed information, search for movies, and manage their profile with a clean and dark-themed UI.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Features
+- User Authentication (Login & Signup)
+- Browse Popular Movies
+- Movie Details Screen
+- Search for Movies
+- User Profile & Watch History
+- Clean Dark UI
+- REST API Integration
+- Responsive UI (Android & iOS)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Tech Stack
+- Flutter & Dart
+- REST APIs
+- MVC / Clean Architecture
+- State Management
+- Custom UI Components
+
+---
+
+## 📱 App Screenshots
+
+<p align="center">
+  <img src="assets/readme/onBoarding.png" width="200"/>
+  <img src="assets/readme/onBoarding1.png" width="200"/>
+  <img src="assets/readme/login.png" width="200"/>
+</p>
+
+<p align="center">
+  <img src="assets/readme/signup.png" width="200"/>
+  <img src="assets/readme/home.png" width="200"/>
+  <img src="assets/readme/search.png" width="200"/>
+</p>
+
+<p align="center">
+  <img src="assets/readme/movieDetails.png" width="200"/>
+  <img src="assets/readme/movieDetails1.png" width="200"/>
+</p>
+
+<p align="center">
+  <img src="assets/readme/editProfile.png" width="200"/>
+  <img src="assets/readme/profileHistory.png" width="200"/>
+  <img src="assets/readme/profileWatch.png" width="200"/>
+</p>
+
+---
+
+## 📦 Project Structure
+```text
+lib/
+ ├── core
+ ├── features
+ ├── l10n
+ ├── main.dart
+  ---
+
+## 👨‍💻 Author
+**Abdelrahman Ghanima**  
+Flutter Mobile Application Developer
+
+---
+
+## ⭐ Show Your Support
+If you like this project, give it a ⭐ on GitHub!
