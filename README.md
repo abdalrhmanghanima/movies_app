@@ -9,6 +9,7 @@ Movies App allows users to explore popular movies, view detailed information, se
 
 ---
 
+
 ## 🚀 Features
 - User Authentication (Login & Signup)
 - Browse Popular Movies
